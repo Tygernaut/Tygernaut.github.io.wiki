@@ -3,7 +3,8 @@
 
 ## FZP Module
 [Настройка-xinetd](Настройка-xinetd)
-
+## Wago gateway
+[Проброс портов](Настройка-xinetd)
 ## DTS Server
 
 ## WinCC OA Server
