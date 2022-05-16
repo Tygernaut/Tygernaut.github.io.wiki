@@ -9,8 +9,8 @@ http://127.0.0.1:1311
 ## Настройка включения сервера при наличии питания
 В боковом меню выбираем `System>BIOS>System Security`  
   
-![3](https://github.com/Tigernauts/Tigernauts.github.io/blob/main/wiki/img/DELL/3.png)  
+![4](https://github.com/Tigernauts/Tigernauts.github.io/blob/main/wiki/img/DELL/4.png)  
 
 Настраиваем включение сервера по появлению питания  
 
-![4](https://github.com/Tigernauts/Tigernauts.github.io/blob/main/wiki/img/DELL/5.png)
+![5](https://github.com/Tigernauts/Tigernauts.github.io/blob/main/wiki/img/DELL/5.png)
